@@ -1,0 +1,98 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "A user of the IELTS platform.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string" },
+        "name": { "type": "string" },
+        "role": { "type": "string", "enum": ["ADMIN", "TEACHER", "STUDENT"] },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["uid", "email", "role"]
+    },
+    "Class": {
+      "title": "Class",
+      "description": "A class of students.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "teacherId": { "type": "string" },
+        "studentIds": { "type": "array" }
+      },
+      "required": ["name"]
+    },
+    "Lesson": {
+      "title": "Lesson",
+      "description": "An IELTS test or lesson.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "type": { "type": "string" },
+        "modules": { "type": "array" },
+        "ownerId": { "type": "string" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["title", "ownerId"]
+    },
+    "Homework": {
+      "title": "Homework",
+      "description": "An assignment given to a class or student.",
+      "type": "object",
+      "properties": {
+        "lessonId": { "type": "string" },
+        "assigneeId": { "type": "string" },
+        "assigneeType": { "type": "string", "enum": ["CLASS", "STUDENT"] },
+        "assignedBy": { "type": "string" },
+        "dueDate": { "type": "string" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["lessonId", "assigneeId", "assigneeType", "assignedBy"]
+    },
+    "PracticeSession": {
+      "title": "Practice Session",
+      "description": "A student's practice session.",
+      "type": "object",
+      "properties": {
+        "studentId": { "type": "string" },
+        "lessonId": { "type": "string" },
+        "homeworkId": { "type": "string" },
+        "module": { "type": "string" },
+        "startedAt": { "type": "string" },
+        "lastActivityAt": { "type": "string" },
+        "endedAt": { "type": "string" },
+        "activeSeconds": { "type": "number" },
+        "status": { "type": "string" },
+        "score": { "type": "number" },
+        "estimatedBand": { "type": "number" }
+      },
+      "required": ["studentId", "lessonId", "module", "startedAt"]
+    }
+  },
+  "firestore": {
+    "users/{userId}": {
+      "schema": { "$ref": "#/entities/User" },
+      "description": "User profiles"
+    },
+    "classes/{classId}": {
+      "schema": { "$ref": "#/entities/Class" },
+      "description": "Classes"
+    },
+    "lessons/{lessonId}": {
+      "schema": { "$ref": "#/entities/Lesson" },
+      "description": "Lessons and tests"
+    },
+    "homework/{homeworkId}": {
+      "schema": { "$ref": "#/entities/Homework" },
+      "description": "Homework assignments"
+    },
+    "practiceSessions/{sessionId}": {
+      "schema": { "$ref": "#/entities/PracticeSession" },
+      "description": "Student practice sessions"
+    }
+  }
+}

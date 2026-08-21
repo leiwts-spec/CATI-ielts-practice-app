@@ -1,0 +1,6 @@
+{
+  "name": "IELTS AI Platform",
+  "description": "Nền tảng luyện thi IELTS thông minh với tính năng trích xuất đề thi từ PDF bằng Gemini AI, quản lý kho bài học, và phòng thi thử tương tác.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

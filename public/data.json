@@ -1,0 +1,1958 @@
+{
+  "schema_version": "1.0.0",
+  "collection_id": "ielts-vol1-ai-studio",
+  "title": "IELTS Practice Volume 1 - AI Studio Collection",
+  "test_count": 10,
+  "tests": [
+    {
+      "$schema": "../schema/ielts-computer-test.schema.json",
+      "schema_version": "1.0.0",
+      "test_id": "vol1-test-01",
+      "title": "IELTS Practice Volume 1 - Test 1",
+      "source": {
+        "filename": "Final Vol 1 (ban chinh sua).docx",
+        "test_number": 1,
+        "content_normalization": "whitespace_only; dotted blanks converted to {{q:N}}",
+        "answer_key_present": false,
+        "listening_audio_present": false,
+        "listening_transcripts_present": true
+      },
+      "exam_config": {
+        "mode": "IELTS-style computer practice",
+        "official_product_claim": false,
+        "auto_save": true,
+        "flag_for_review": true,
+        "reading_highlight_and_notes": true
+      },
+      "listening": {
+        "module": "listening",
+        "question_count": 40,
+        "duration_seconds": 1800,
+        "review_seconds": 120,
+        "audio": {
+          "status": "not_in_source_document",
+          "file": null,
+          "strict_mode": "single_play_when_audio_is_added"
+        },
+        "transcript_visibility": "review_mode_only",
+        "parts": [
+          {
+            "part_number": 1,
+            "title": "Beechen Festival",
+            "question_range": [
+              1,
+              10
+            ],
+            "question_groups": [
+              {
+                "group_id": "q01-q06",
+                "question_range": [
+                  1,
+                  6
+                ],
+                "question_type": "table_completion",
+                "answer_rule": {
+                  "raw": "Write ONE WORD AND/OR A NUMBER for each answer.",
+                  "max_words": 1,
+                  "allows_number": true
+                },
+                "render_blocks": [
+                  {
+                    "id": "b0037",
+                    "source_block": 37,
+                    "source_paragraph": 36,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "Questions 1-6"
+                  },
+                  {
+                    "id": "b0038",
+                    "source_block": 38,
+                    "source_paragraph": 37,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "Complete the table below."
+                  },
+                  {
+                    "id": "b0039",
+                    "source_block": 39,
+                    "source_paragraph": 38,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "Write ONE WORD AND/OR A NUMBER for each answer."
+                  },
+                  {
+                    "id": "b0040",
+                    "source_block": 40,
+                    "source_table": 1,
+                    "type": "table",
+                    "rows": [
+                      [
+                        {
+                          "paragraphs": [
+                            "Beechen Festival"
+                          ],
+                          "text": "Beechen Festival",
+                          "colspan": 5
+                        }
+                      ],
+                      [
+                        {
+                          "paragraphs": [
+                            "Date"
+                          ],
+                          "text": "Date",
+                          "colspan": 1
+                        },
+                        {
+                          "paragraphs": [
+                            "Time"
+                          ],
+                          "text": "Time",
+                          "colspan": 1
+                        },
+                        {
+                          "paragraphs": [
+                            "Activity"
+                          ],
+                          "text": "Activity",
+                          "colspan": 1
+                        },
+                        {
+                          "paragraphs": [
+                            "Place"
+                          ],
+                          "text": "Place",
+                          "colspan": 1
+                        },
+                        {
+                          "paragraphs": [
+                            "Comments"
+                          ],
+                          "text": "Comments",
+                          "colspan": 1
+                        }
+                      ],
+                      [
+                        {
+                          "paragraphs": [
+                            "June 19th"
+                          ],
+                          "text": "June 19th",
+                          "colspan": 1
+                        },
+                        {
+                          "paragraphs": [
+                            "7 p.m."
+                          ],
+                          "text": "7 p.m.",
+                          "colspan": 1
+                        },
+                        {
+                          "paragraphs": [
+                            "Example",
+                            "concert"
+                          ],
+                          "text": "Example\nconcert",
+                          "colspan": 1
+                        },
+                        {
+                          "paragraphs": [
+                            "the {{q:1}}"
+                          ],
+                          "text": "the {{q:1}}",
+                          "colspan": 1
+                        },
+                        {
+                          "paragraphs": [],
+                          "text": "",
+                          "colspan": 1
+                        }
+                      ],
+                      [
+                        {
+                          "paragraphs": [
+                            "June 20th"
+                          ],
+                          "text": "June 20th",
+                          "colspan": 1
+                        },
+                        {
+                          "paragraphs": [
+                            "{{q:2}} p.m"
+                          ],
+                          "text": "{{q:2}} p.m",
+                          "colspan": 1
+                        },
+                        {
+                          "paragraphs": [
+                            "tour"
+                          ],
+                          "text": "tour",
+                          "colspan": 1
+                        },
+                        {
+                          "paragraphs": [
+                            "meet at the",
+                            "{{q:3}}"
+                          ],
+                          "text": "meet at the\n{{q:3}}",
+                          "colspan": 1
+                        },
+                        {
+                          "paragraphs": [
+                            "includes a visit to an old flour mill"
+                          ],
+                          "text": "includes a visit to an old flour mill",
+                          "colspan": 1
+                        }
+                      ],
+                      [
+                        {
+                          "paragraphs": [
+                            "June 21st"
+                          ],
+                          "text": "June 21st",
+                          "colspan": 1
+                        },
+                        {
+                          "paragraphs": [
+                            "all day"
+                          ],
+                          "text": "all day",
+                          "colspan": 1
+                        },
+                        {
+                          "paragraphs": [
+                            "children's {{q:4}} competition"
+                          ],
+                          "text": "children's {{q:4}} competition",
+                          "colspan": 1
+                        },
+                        {
+                          "paragraphs": [
+                            "Beechen Community Centre"
+                          ],
+                          "text": "Beechen Community Centre",
+                          "colspan": 1
+                        },
+                        {
+                          "paragraphs": [
+                            "bring a {{q:5}}"
+                          ],
+                          "text": "bring a {{q:5}}",
+                          "colspan": 1
+                        }
+                      ],
+                      [
+                        {
+                          "paragraphs": [
+                            "June 21st"
+                          ],
+                          "text": "June 21st",
+                          "colspan": 1
+                        },
+                        {
+                          "paragraphs": [
+                            "evening"
+                          ],
+                          "text": "evening",
+                          "colspan": 1
+                        },
+                        {
+                          "paragraphs": [
+                            "fireworks"
+                          ],
+                          "text": "fireworks",
+                          "colspan": 1
+                        },
+                        {
+                          "paragraphs": [
+                            "by the {{q:6}}"
+                          ],
+                          "text": "by the {{q:6}}",
+                          "colspan": 1
+                        },
+                        {
+                          "paragraphs": [],
+                          "text": "",
+                          "colspan": 1
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "id": "b0041",
+                    "source_block": 41,
+                    "source_paragraph": 39,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": ""
+                  }
+                ],
+                "questions": [
+                  {
+                    "number": 1,
+                    "prompt": "the [answer]",
+                    "control": "text",
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 2,
+                    "prompt": "[answer] p.m",
+                    "control": "text",
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 3,
+                    "prompt": "[answer]",
+                    "control": "text",
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 4,
+                    "prompt": "children's [answer] competition",
+                    "control": "text",
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 5,
+                    "prompt": "bring a [answer]",
+                    "control": "text",
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 6,
+                    "prompt": "by the [answer]",
+                    "control": "text",
+                    "accepted_answers": []
+                  }
+                ]
+              },
+              {
+                "group_id": "q07-q10",
+                "question_range": [
+                  7,
+                  10
+                ],
+                "question_type": "note_completion",
+                "answer_rule": {
+                  "raw": "Write ONE WORD AND/OR A NUMBER for each answer.",
+                  "max_words": 1,
+                  "allows_number": true
+                },
+                "render_blocks": [
+                  {
+                    "id": "b0042",
+                    "source_block": 42,
+                    "source_paragraph": 40,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "Questions 7-10"
+                  },
+                  {
+                    "id": "b0043",
+                    "source_block": 43,
+                    "source_paragraph": 41,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "Complete the notes below."
+                  },
+                  {
+                    "id": "b0044",
+                    "source_block": 44,
+                    "source_paragraph": 42,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "Write ONE WORD AND/OR A NUMBER for each answer."
+                  },
+                  {
+                    "id": "b0045",
+                    "source_block": 45,
+                    "source_paragraph": 43,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "7 This year, activities end by {{q:7}} pm."
+                  },
+                  {
+                    "id": "b0046",
+                    "source_block": 46,
+                    "source_paragraph": 44,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "8 There won't be any {{q:8}} in the town center this year."
+                  },
+                  {
+                    "id": "b0047",
+                    "source_block": 47,
+                    "source_paragraph": 45,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "9 The festival's web address is www. {{q:9}} com."
+                  },
+                  {
+                    "id": "b0048",
+                    "source_block": 48,
+                    "source_paragraph": 46,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "10 Festival organisers would like to receive {{q:10}} online."
+                  }
+                ],
+                "questions": [
+                  {
+                    "number": 7,
+                    "prompt": "7 This year, activities end by [answer] pm.",
+                    "control": "text",
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 8,
+                    "prompt": "8 There won't be any [answer] in the town center this year.",
+                    "control": "text",
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 9,
+                    "prompt": "9 The festival's web address is www. [answer] com.",
+                    "control": "text",
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 10,
+                    "prompt": "10 Festival organisers would like to receive [answer] online.",
+                    "control": "text",
+                    "accepted_answers": []
+                  }
+                ]
+              }
+            ],
+            "transcript_segments": [
+              {
+                "segment_number": 1,
+                "speakers": [
+                  "WOMAN:\nMAN:\nWOMAN:\nMAN:\nWOMAN:\nMAN:\nWOMAN:\nMAN:\nWOMAN:\nMAN:\nWOMAN:\nMAN:\nWOMAN:\nMAN:\nWOMAN:\nMAN:\nWOMAN:\nMAN:\nWOMAN:\nMAN:"
+                ],
+                "text": "Beechen Festival office.\nOh, hello. I want to check some details about the festival. I know tickets are running out fast and I haven't got access to the internet at present. My computer's down.\nOkay. Well, the first activity is on June the 19th at 7pm and it's a concert with local musicians performing.\nOh, lovely. Is it in the theatre, like last year?\nYes, that's right. And for the next activity, on the 20th, the time's changed.\nIs that the tour?\nYes. Now, it does say on the tickets that it's a 3:40 start, but that's an error. There wasn't time to update them, unfortunately, so it should say 4:30 instead. The correct time is on the website, though.\nOh, right. Because one of my friends wants to go on that, to see Beechen with an expert and find out about the town and its history. Does she need to get a ticket in advance?\nNo, just turn up at the station where the guide will be waiting. They'll start from there, and I think the plan is to stop for a break in the park. And there's no charge for the tour. And the tour will finish with a visit to the sixteenth-century mill where they used to make flour. It's recently been restored.\nFine.\nAnd then on the 21st, there's an all-day event for children.\nOh, that could be good for my visitors. They're bringing theirs, you see.\nRight. Well, the plan was to have a painting competition for the kids, but it's now going to be cooking instead. And there'll be prizes for all the different age groups.\nOh, great!\nAnd it's in Beechen Community Centre.\nOh, yes, I know where that is.\nThey don't need to bring any ingredients, but they'll need to have a plate to put whatever they've made on so they can display it and then take it home.\nSounds good. And are they going ahead with the fireworks in the evening, or is that cancelled? There was an article in the paper after last year's display which suggested it might not be happening again.\nThat's right. No, that's still on. It's getting more popular each year, and having it in the town square was starting to be a bit difficult because of the numbers, which is why it's next to the river this time. It'll be easy for large numbers of people to get to.\nYes, of course. I'm sure there's lots to look forward to.",
+                "question_cues": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "segment_number": 2,
+                "speakers": [
+                  "MAN:\nWOMAN:\nMAN:\nWOMAN:\nMAN:\nWOMAN:\nMAN:\nWOMAN:\nMAN:"
+                ],
+                "text": "OK, now I just want to check how it's going to impact on me as a local resident. I mean, some people last year thought it was too noisy at night.\nYes, I know. And that's why this year, evening events won't go on beyond 11:15. I know previously some activities lasted until 11:45. And the new time applies now to all the events, every evening.\nOK.\nAnd another change, perhaps you know about this already, is that because of high visitor numbers, parking in the town centre isn't going to be allowed. It'll be outside town.\nOh, yes, to keep the streets clear, I suppose, for all the visitors. I did know, actually, and it's not really going to be a problem for me.\nRight.\nI mean, I could just walk into town from my home.\nOK. Well, anyway, if you want to check any more details about the festival, once you're back online, you can look at www.events.com and you'll be able to comment on what activities you enjoyed. And what would really help the organisers would be if people could use the website to give feedback about what they enjoyed and that kind of thing. This will help them plan for next year.\nThat's probably a good idea. And with pricing, I know local residents…",
+                "question_cues": [
+                  7,
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "part_number": 2,
+            "title": "Walking Holiday",
+            "question_range": [
+              11,
+              20
+            ],
+            "question_groups": [
+              {
+                "group_id": "q11-q14",
+                "question_range": [
+                  11,
+                  14
+                ],
+                "question_type": "multiple_choice_single",
+                "answer_rule": {
+                  "raw": "Choose the correct letter, A, B or C.",
+                  "allows_number": false
+                },
+                "render_blocks": [
+                  {
+                    "id": "b0050",
+                    "source_block": 50,
+                    "source_paragraph": 48,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "Questions 11-14"
+                  },
+                  {
+                    "id": "b0051",
+                    "source_block": 51,
+                    "source_paragraph": 49,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "Choose the correct letter, A, B or C."
+                  },
+                  {
+                    "id": "b0052",
+                    "source_block": 52,
+                    "source_paragraph": 50,
+                    "type": "paragraph",
+                    "style": "Heading 2",
+                    "text": "Walking Holiday"
+                  },
+                  {
+                    "id": "b0053",
+                    "source_block": 53,
+                    "source_paragraph": 51,
+                    "type": "paragraph",
+                    "style": "Heading 3",
+                    "text": "11 Approximately how many passengers does the ferry hold?"
+                  },
+                  {
+                    "id": "b0054",
+                    "source_block": 54,
+                    "source_paragraph": 52,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "160"
+                  },
+                  {
+                    "id": "b0055",
+                    "source_block": 55,
+                    "source_paragraph": 53,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "600"
+                  },
+                  {
+                    "id": "b0056",
+                    "source_block": 56,
+                    "source_paragraph": 54,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "2000"
+                  },
+                  {
+                    "id": "b0057",
+                    "source_block": 57,
+                    "source_paragraph": 55,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": ""
+                  },
+                  {
+                    "id": "b0058",
+                    "source_block": 58,
+                    "source_paragraph": 56,
+                    "type": "paragraph",
+                    "style": "Heading 3",
+                    "text": "12 Which items should the tourists pack in a separate bag?"
+                  },
+                  {
+                    "id": "b0059",
+                    "source_block": 59,
+                    "source_paragraph": 57,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "Food"
+                  },
+                  {
+                    "id": "b0060",
+                    "source_block": 60,
+                    "source_paragraph": 58,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "Reading material"
+                  },
+                  {
+                    "id": "b0061",
+                    "source_block": 61,
+                    "source_paragraph": 59,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "Medicines"
+                  },
+                  {
+                    "id": "b0062",
+                    "source_block": 62,
+                    "source_paragraph": 60,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": ""
+                  },
+                  {
+                    "id": "b0063",
+                    "source_block": 63,
+                    "source_paragraph": 61,
+                    "type": "paragraph",
+                    "style": "Heading 3",
+                    "text": "13 The hostel in La Vega de Liebana has"
+                  },
+                  {
+                    "id": "b0064",
+                    "source_block": 64,
+                    "source_paragraph": 62,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "good washing facilities."
+                  },
+                  {
+                    "id": "b0065",
+                    "source_block": 65,
+                    "source_paragraph": 63,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "a games room."
+                  },
+                  {
+                    "id": "b0066",
+                    "source_block": 66,
+                    "source_paragraph": 64,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "a number of single bedrooms."
+                  },
+                  {
+                    "id": "b0067",
+                    "source_block": 67,
+                    "source_paragraph": 65,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": ""
+                  },
+                  {
+                    "id": "b0068",
+                    "source_block": 68,
+                    "source_paragraph": 66,
+                    "type": "paragraph",
+                    "style": "Heading 3",
+                    "text": "14 Residents at the hostel are not allowed to"
+                  },
+                  {
+                    "id": "b0069",
+                    "source_block": 69,
+                    "source_paragraph": 67,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "take furniture out of the hostel building."
+                  },
+                  {
+                    "id": "b0070",
+                    "source_block": 70,
+                    "source_paragraph": 68,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "enter the hostel after a certain time."
+                  },
+                  {
+                    "id": "b0071",
+                    "source_block": 71,
+                    "source_paragraph": 69,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "smoke in the hostel gardens."
+                  },
+                  {
+                    "id": "b0072",
+                    "source_block": 72,
+                    "source_paragraph": 70,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": ""
+                  }
+                ],
+                "questions": [
+                  {
+                    "number": 11,
+                    "prompt": "Approximately how many passengers does the ferry hold?",
+                    "control": "radio",
+                    "options": [
+                      {
+                        "value": "A",
+                        "label": "160"
+                      },
+                      {
+                        "value": "B",
+                        "label": "600"
+                      },
+                      {
+                        "value": "C",
+                        "label": "2000"
+                      }
+                    ],
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 12,
+                    "prompt": "Which items should the tourists pack in a separate bag?",
+                    "control": "radio",
+                    "options": [
+                      {
+                        "value": "A",
+                        "label": "Food"
+                      },
+                      {
+                        "value": "B",
+                        "label": "Reading material"
+                      },
+                      {
+                        "value": "C",
+                        "label": "Medicines"
+                      }
+                    ],
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 13,
+                    "prompt": "The hostel in La Vega de Liebana has",
+                    "control": "radio",
+                    "options": [
+                      {
+                        "value": "A",
+                        "label": "good washing facilities."
+                      },
+                      {
+                        "value": "B",
+                        "label": "a games room."
+                      },
+                      {
+                        "value": "C",
+                        "label": "a number of single bedrooms."
+                      }
+                    ],
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 14,
+                    "prompt": "Residents at the hostel are not allowed to",
+                    "control": "radio",
+                    "options": [
+                      {
+                        "value": "A",
+                        "label": "take furniture out of the hostel building."
+                      },
+                      {
+                        "value": "B",
+                        "label": "enter the hostel after a certain time."
+                      },
+                      {
+                        "value": "C",
+                        "label": "smoke in the hostel gardens."
+                      }
+                    ],
+                    "accepted_answers": []
+                  }
+                ]
+              },
+              {
+                "group_id": "q15-q17",
+                "question_range": [
+                  15,
+                  17
+                ],
+                "question_type": "note_completion",
+                "answer_rule": {
+                  "raw": "Write NO MORE THAN THREE WORDS for each answer.",
+                  "max_words": 3,
+                  "allows_number": false
+                },
+                "render_blocks": [
+                  {
+                    "id": "b0073",
+                    "source_block": 73,
+                    "source_paragraph": 71,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "Questions 15-17"
+                  },
+                  {
+                    "id": "b0074",
+                    "source_block": 74,
+                    "source_paragraph": 72,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "Complete the notes below."
+                  },
+                  {
+                    "id": "b0075",
+                    "source_block": 75,
+                    "source_paragraph": 73,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "Write NO MORE THAN THREE WORDS for each answer."
+                  },
+                  {
+                    "id": "b0076",
+                    "source_block": 76,
+                    "source_table": 2,
+                    "type": "table",
+                    "rows": [
+                      [
+                        {
+                          "paragraphs": [
+                            "Clothes and equipment to bring",
+                            "boots with thick soles",
+                            "spare {{q:15}}",
+                            "light waterproofs",
+                            "suncream: strength - {{q:16}}",
+                            "a {{q:17}} folder for map, etc."
+                          ],
+                          "text": "Clothes and equipment to bring\nboots with thick soles\nspare {{q:15}}\nlight waterproofs\nsuncream: strength - {{q:16}}\na {{q:17}} folder for map, etc.",
+                          "colspan": 1
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "id": "b0077",
+                    "source_block": 77,
+                    "source_paragraph": 74,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": ""
+                  }
+                ],
+                "questions": [
+                  {
+                    "number": 15,
+                    "prompt": "spare [answer]",
+                    "control": "text",
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 16,
+                    "prompt": "suncream: strength - [answer]",
+                    "control": "text",
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 17,
+                    "prompt": "a [answer] folder for map, etc.",
+                    "control": "text",
+                    "accepted_answers": []
+                  }
+                ]
+              },
+              {
+                "group_id": "q18-q20",
+                "question_range": [
+                  18,
+                  20
+                ],
+                "question_type": "multiple_choice_multiple",
+                "answer_rule": {
+                  "raw": "Choose THREE letters, A-G.",
+                  "allows_number": false
+                },
+                "render_blocks": [
+                  {
+                    "id": "b0078",
+                    "source_block": 78,
+                    "source_paragraph": 75,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "Questions 18-20"
+                  },
+                  {
+                    "id": "b0079",
+                    "source_block": 79,
+                    "source_paragraph": 76,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "Choose THREE letters, A-G."
+                  },
+                  {
+                    "id": "b0080",
+                    "source_block": 80,
+                    "source_paragraph": 77,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "Which THREE of the following features of the area in Spain does the speaker talk about?"
+                  },
+                  {
+                    "id": "b0081",
+                    "source_block": 81,
+                    "source_paragraph": 78,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "altitude"
+                  },
+                  {
+                    "id": "b0082",
+                    "source_block": 82,
+                    "source_paragraph": 79,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "coastline"
+                  },
+                  {
+                    "id": "b0083",
+                    "source_block": 83,
+                    "source_paragraph": 80,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "economy"
+                  },
+                  {
+                    "id": "b0084",
+                    "source_block": 84,
+                    "source_paragraph": 81,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "temperatures"
+                  },
+                  {
+                    "id": "b0085",
+                    "source_block": 85,
+                    "source_paragraph": 82,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "culture"
+                  },
+                  {
+                    "id": "b0086",
+                    "source_block": 86,
+                    "source_paragraph": 83,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "vegetation"
+                  },
+                  {
+                    "id": "b0087",
+                    "source_block": 87,
+                    "source_paragraph": 84,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "wildlife"
+                  },
+                  {
+                    "id": "b0088",
+                    "source_block": 88,
+                    "source_paragraph": 85,
+                    "type": "paragraph",
+                    "style": "Heading 1",
+                    "text": ""
+                  }
+                ],
+                "questions": [
+                  {
+                    "number": 18,
+                    "prompt": null,
+                    "control": "choice_slot",
+                    "shared_control": {
+                      "question_numbers": [
+                        18,
+                        19,
+                        20
+                      ],
+                      "control": "checkbox_group",
+                      "select_count": 3,
+                      "options": [
+                        {
+                          "value": "A",
+                          "label": "altitude"
+                        },
+                        {
+                          "value": "B",
+                          "label": "coastline"
+                        },
+                        {
+                          "value": "C",
+                          "label": "economy"
+                        },
+                        {
+                          "value": "D",
+                          "label": "temperatures"
+                        },
+                        {
+                          "value": "E",
+                          "label": "culture"
+                        },
+                        {
+                          "value": "F",
+                          "label": "vegetation"
+                        },
+                        {
+                          "value": "G",
+                          "label": "wildlife"
+                        }
+                      ],
+                      "accepted_answers": []
+                    },
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 19,
+                    "prompt": null,
+                    "control": "choice_slot",
+                    "shared_control": {
+                      "question_numbers": [
+                        18,
+                        19,
+                        20
+                      ],
+                      "control": "checkbox_group",
+                      "select_count": 3,
+                      "options": [
+                        {
+                          "value": "A",
+                          "label": "altitude"
+                        },
+                        {
+                          "value": "B",
+                          "label": "coastline"
+                        },
+                        {
+                          "value": "C",
+                          "label": "economy"
+                        },
+                        {
+                          "value": "D",
+                          "label": "temperatures"
+                        },
+                        {
+                          "value": "E",
+                          "label": "culture"
+                        },
+                        {
+                          "value": "F",
+                          "label": "vegetation"
+                        },
+                        {
+                          "value": "G",
+                          "label": "wildlife"
+                        }
+                      ],
+                      "accepted_answers": []
+                    },
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 20,
+                    "prompt": null,
+                    "control": "choice_slot",
+                    "shared_control": {
+                      "question_numbers": [
+                        18,
+                        19,
+                        20
+                      ],
+                      "control": "checkbox_group",
+                      "select_count": 3,
+                      "options": [
+                        {
+                          "value": "A",
+                          "label": "altitude"
+                        },
+                        {
+                          "value": "B",
+                          "label": "coastline"
+                        },
+                        {
+                          "value": "C",
+                          "label": "economy"
+                        },
+                        {
+                          "value": "D",
+                          "label": "temperatures"
+                        },
+                        {
+                          "value": "E",
+                          "label": "culture"
+                        },
+                        {
+                          "value": "F",
+                          "label": "vegetation"
+                        },
+                        {
+                          "value": "G",
+                          "label": "wildlife"
+                        }
+                      ],
+                      "accepted_answers": []
+                    },
+                    "accepted_answers": []
+                  }
+                ]
+              }
+            ],
+            "transcript_segments": [
+              {
+                "segment_number": 1,
+                "speakers": [],
+                "text": "Well, good evening, everyone. My name's Gary Payne and I'll be the leader for your walking holiday in Spain. And the purpose of this evening's meeting is for us all to get to know each other in advance and for you to ask any questions you may have about the holiday. So I'll begin by telling you a little bit about what to expect. Now, the ferry crossing from England to Santander in Spain takes about 24 hours. We'll be sailing on the Prince Regent, which was first launched in the 1980s. As well as the crew of 160, it can accommodate about 2,000 people and 600 cars, and it sails at an average speed of 37 kilometers an hour. There'll be an onboard map on one of the decks, which charts the ship's progress during the voyage. Although our minibus will be on one of the vehicle decks in the boat, access to these decks is prohibited during the crossing, so when you leave our bus, you'll have to take everything that you're likely to need with you, like toiletries or books and magazines. In fact, it's probably a good idea to put these things in a separate bag beforehand. You shouldn't need snacks on board as meals are provided, and they're quite substantial. And if you don't feel well or get a headache, you can get tablets from me. I always carry an adequate supply. Now, once we're in Spain, we'll be based at a hostel in a small village called La Vega de Lebana, about 120 kilometres from Santander. It's a very picturesque area that's retained a lot of its traditional industry and culture. The hostel accommodation's fairly simple. There are bunk beds, and each room holds four to eight people. But the bathrooms and showers are of a high standard. The hostel residents have the use of tennis courts nearby, if you feel like a game. We'll be given breakfast and an evening meal at the hostel. In general, the hostel is relaxed, but there are a few rules which the owners enforce strictly. Smoking is not allowed anywhere inside the building, and food and drink is banned in the dormitories. Any chairs or tables which you take outside into the gardens must be returned every evening to their original place. And finally, the doors are locked after midnight out of consideration for other guests who are trying to sleep.",
+                "question_cues": [
+                  11,
+                  12,
+                  13,
+                  14
+                ]
+              },
+              {
+                "segment_number": 2,
+                "speakers": [],
+                "text": "Now that's enough about travel and accommodation. But before I move on, I should say something briefly about equipment. There's a list in the guidebook you've been sent, but I'll just elaborate on one or two items. First, boots. Make sure that the ones you bring have thick soles, that's the most important thing. Don't bring trainers for walking in. Apart from anything else, they're dangerous because they slip. It's important to bring spare socks. Then, about waterproofs. I'd strongly advise you not to come with anything heavy, you know, with a thick lining. The ideal things are those lightweight ones, because they fold up small, and although they do keep the wind out, they don't make you too hot, right? Next, sun cream. This is absolutely essential. And regarding the strength, make sure you get what's known as total block. Even factor 25 isn't good enough for those latitudes in July. Then, let's see, bring a folder to keep your map and other papers in, you know, one of those plastic ones. It's not very likely to rain, but if it does, you'll find it soaks everything. So, that's the practicalities over. Now let me tell you a little bit about the area in Spain where we'll be walking. The Picos de Europa. It's a very popular area for tourists because of its spectacular peaks. Although they're only 25 kilometres from the sea, the highest peaks are more than 2,600 metres high and have year-round snowcaps. On the highest peaks, you've got alpine plants that are only free of their snow cover for a few months a year. Then you've got meadows that are full of wildflowers at certain times of the year. Then the northern slopes are covered by woodlands, giving homes to rare species such as wolves and bears. And because of the variety of plant life, which survives in that part of Europe due to the traditional way of life there...",
+                "question_cues": [
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ]
+              }
+            ]
+          },
+          {
+            "part_number": 3,
+            "title": "Peer Assessment",
+            "question_range": [
+              21,
+              30
+            ],
+            "question_groups": [
+              {
+                "group_id": "q21-q24",
+                "question_range": [
+                  21,
+                  24
+                ],
+                "question_type": "multiple_choice_single",
+                "answer_rule": {
+                  "raw": "Choose the correct letter, A, B or C.",
+                  "allows_number": false
+                },
+                "render_blocks": [
+                  {
+                    "id": "b0090",
+                    "source_block": 90,
+                    "source_paragraph": 87,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "Questions 21-24"
+                  },
+                  {
+                    "id": "b0091",
+                    "source_block": 91,
+                    "source_paragraph": 88,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "Choose the correct letter, A, B or C."
+                  },
+                  {
+                    "id": "b0092",
+                    "source_block": 92,
+                    "source_paragraph": 89,
+                    "type": "paragraph",
+                    "style": "Heading 2",
+                    "text": "Peer Assessment"
+                  },
+                  {
+                    "id": "b0093",
+                    "source_block": 93,
+                    "source_paragraph": 90,
+                    "type": "paragraph",
+                    "style": "Heading 3",
+                    "text": "21 Sally says many students see peer assessment as"
+                  },
+                  {
+                    "id": "b0094",
+                    "source_block": 94,
+                    "source_paragraph": 91,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "a way for tutors to save time."
+                  },
+                  {
+                    "id": "b0095",
+                    "source_block": 95,
+                    "source_paragraph": 92,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "a useful learning tool."
+                  },
+                  {
+                    "id": "b0096",
+                    "source_block": 96,
+                    "source_paragraph": 93,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "a valuable form of assessment."
+                  },
+                  {
+                    "id": "b0097",
+                    "source_block": 97,
+                    "source_paragraph": 94,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": ""
+                  },
+                  {
+                    "id": "b0098",
+                    "source_block": 98,
+                    "source_paragraph": 95,
+                    "type": "paragraph",
+                    "style": "Heading 3",
+                    "text": "22 What do Steve and Sally agree is an advantage of peer assessment?"
+                  },
+                  {
+                    "id": "b0099",
+                    "source_block": 99,
+                    "source_paragraph": 96,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "It's more reliable than self-assessment."
+                  },
+                  {
+                    "id": "b0100",
+                    "source_block": 100,
+                    "source_paragraph": 97,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "It increases students' self-awareness."
+                  },
+                  {
+                    "id": "b0101",
+                    "source_block": 101,
+                    "source_paragraph": 98,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "It builds rapport between students."
+                  },
+                  {
+                    "id": "b0102",
+                    "source_block": 102,
+                    "source_paragraph": 99,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": ""
+                  },
+                  {
+                    "id": "b0103",
+                    "source_block": 103,
+                    "source_paragraph": 100,
+                    "type": "paragraph",
+                    "style": "Heading 3",
+                    "text": "23 If the peer assessment marks seem incorrect,"
+                  },
+                  {
+                    "id": "b0104",
+                    "source_block": 104,
+                    "source_paragraph": 101,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "students should mark the assignments again."
+                  },
+                  {
+                    "id": "b0105",
+                    "source_block": 105,
+                    "source_paragraph": 102,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "the tutor should check those assignments."
+                  },
+                  {
+                    "id": "b0106",
+                    "source_block": 106,
+                    "source_paragraph": 103,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "the marking criteria should be rewritten."
+                  },
+                  {
+                    "id": "b0107",
+                    "source_block": 107,
+                    "source_paragraph": 104,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": ""
+                  },
+                  {
+                    "id": "b0108",
+                    "source_block": 108,
+                    "source_paragraph": 105,
+                    "type": "paragraph",
+                    "style": "Heading 3",
+                    "text": "24 How were the presentations in the research project marked?"
+                  },
+                  {
+                    "id": "b0109",
+                    "source_block": 109,
+                    "source_paragraph": 106,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "Students and lecturers marked all the presentations."
+                  },
+                  {
+                    "id": "b0110",
+                    "source_block": 110,
+                    "source_paragraph": 107,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "Students chose which presentations they wanted to mark."
+                  },
+                  {
+                    "id": "b0111",
+                    "source_block": 111,
+                    "source_paragraph": 108,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "Lecturers marked a selection of presentations."
+                  },
+                  {
+                    "id": "b0112",
+                    "source_block": 112,
+                    "source_paragraph": 109,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": ""
+                  }
+                ],
+                "questions": [
+                  {
+                    "number": 21,
+                    "prompt": "Sally says many students see peer assessment as",
+                    "control": "radio",
+                    "options": [
+                      {
+                        "value": "A",
+                        "label": "a way for tutors to save time."
+                      },
+                      {
+                        "value": "B",
+                        "label": "a useful learning tool."
+                      },
+                      {
+                        "value": "C",
+                        "label": "a valuable form of assessment."
+                      }
+                    ],
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 22,
+                    "prompt": "What do Steve and Sally agree is an advantage of peer assessment?",
+                    "control": "radio",
+                    "options": [
+                      {
+                        "value": "A",
+                        "label": "It's more reliable than self-assessment."
+                      },
+                      {
+                        "value": "B",
+                        "label": "It increases students' self-awareness."
+                      },
+                      {
+                        "value": "C",
+                        "label": "It builds rapport between students."
+                      }
+                    ],
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 23,
+                    "prompt": "If the peer assessment marks seem incorrect,",
+                    "control": "radio",
+                    "options": [
+                      {
+                        "value": "A",
+                        "label": "students should mark the assignments again."
+                      },
+                      {
+                        "value": "B",
+                        "label": "the tutor should check those assignments."
+                      },
+                      {
+                        "value": "C",
+                        "label": "the marking criteria should be rewritten."
+                      }
+                    ],
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 24,
+                    "prompt": "How were the presentations in the research project marked?",
+                    "control": "radio",
+                    "options": [
+                      {
+                        "value": "A",
+                        "label": "Students and lecturers marked all the presentations."
+                      },
+                      {
+                        "value": "B",
+                        "label": "Students chose which presentations they wanted to mark."
+                      },
+                      {
+                        "value": "C",
+                        "label": "Lecturers marked a selection of presentations."
+                      }
+                    ],
+                    "accepted_answers": []
+                  }
+                ]
+              },
+              {
+                "group_id": "q25-q30",
+                "question_range": [
+                  25,
+                  30
+                ],
+                "question_type": "matching",
+                "answer_rule": {
+                  "raw": "Write the correct letter, A, B or C, next to questions 25-30.",
+                  "allows_number": false
+                },
+                "render_blocks": [
+                  {
+                    "id": "b0113",
+                    "source_block": 113,
+                    "source_paragraph": 110,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "Questions 25-30"
+                  },
+                  {
+                    "id": "b0114",
+                    "source_block": 114,
+                    "source_paragraph": 111,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "How did the following categories of student markers compare with the rest of the group when marking student presentations?"
+                  },
+                  {
+                    "id": "b0115",
+                    "source_block": 115,
+                    "source_paragraph": 112,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "Write the correct letter, A, B or C, next to questions 25-30."
+                  },
+                  {
+                    "id": "b0116",
+                    "source_block": 116,
+                    "source_table": 3,
+                    "type": "table",
+                    "rows": [
+                      [
+                        {
+                          "paragraphs": [
+                            "They gave higher marks.",
+                            "They gave lower marks.",
+                            "Their marks were not significantly different."
+                          ],
+                          "text": "They gave higher marks.\nThey gave lower marks.\nTheir marks were not significantly different.",
+                          "colspan": 1
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "id": "b0117",
+                    "source_block": 117,
+                    "source_paragraph": 113,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": ""
+                  },
+                  {
+                    "id": "b0118",
+                    "source_block": 118,
+                    "source_paragraph": 114,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "Categories of student markers"
+                  },
+                  {
+                    "id": "b0119",
+                    "source_block": 119,
+                    "source_paragraph": 115,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "25 male students marking female presenters {{q:25}}"
+                  },
+                  {
+                    "id": "b0120",
+                    "source_block": 120,
+                    "source_paragraph": 116,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "26 female students marking male presenters {{q:26}}"
+                  },
+                  {
+                    "id": "b0121",
+                    "source_block": 121,
+                    "source_paragraph": 117,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "27 female students marking female presenters {{q:27}}"
+                  },
+                  {
+                    "id": "b0122",
+                    "source_block": 122,
+                    "source_paragraph": 118,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "28 younger students marking older presenters {{q:28}}"
+                  },
+                  {
+                    "id": "b0123",
+                    "source_block": 123,
+                    "source_paragraph": 119,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "29 students marking presenters from a different university {{q:29}}"
+                  },
+                  {
+                    "id": "b0124",
+                    "source_block": 124,
+                    "source_paragraph": 120,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "30 students who had helped set criteria {{q:30}}"
+                  },
+                  {
+                    "id": "b0125",
+                    "source_block": 125,
+                    "source_paragraph": 121,
+                    "type": "paragraph",
+                    "style": "Heading 1",
+                    "text": ""
+                  }
+                ],
+                "questions": [
+                  {
+                    "number": 25,
+                    "prompt": "25 male students marking female presenters [answer]",
+                    "control": "select",
+                    "options": [
+                      {
+                        "value": "A",
+                        "label": "They gave higher marks."
+                      },
+                      {
+                        "value": "B",
+                        "label": "They gave lower marks."
+                      },
+                      {
+                        "value": "C",
+                        "label": "Their marks were not significantly different."
+                      }
+                    ],
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 26,
+                    "prompt": "26 female students marking male presenters [answer]",
+                    "control": "select",
+                    "options": [
+                      {
+                        "value": "A",
+                        "label": "They gave higher marks."
+                      },
+                      {
+                        "value": "B",
+                        "label": "They gave lower marks."
+                      },
+                      {
+                        "value": "C",
+                        "label": "Their marks were not significantly different."
+                      }
+                    ],
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 27,
+                    "prompt": "27 female students marking female presenters [answer]",
+                    "control": "select",
+                    "options": [
+                      {
+                        "value": "A",
+                        "label": "They gave higher marks."
+                      },
+                      {
+                        "value": "B",
+                        "label": "They gave lower marks."
+                      },
+                      {
+                        "value": "C",
+                        "label": "Their marks were not significantly different."
+                      }
+                    ],
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 28,
+                    "prompt": "28 younger students marking older presenters [answer]",
+                    "control": "select",
+                    "options": [
+                      {
+                        "value": "A",
+                        "label": "They gave higher marks."
+                      },
+                      {
+                        "value": "B",
+                        "label": "They gave lower marks."
+                      },
+                      {
+                        "value": "C",
+                        "label": "Their marks were not significantly different."
+                      }
+                    ],
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 29,
+                    "prompt": "29 students marking presenters from a different university [answer]",
+                    "control": "select",
+                    "options": [
+                      {
+                        "value": "A",
+                        "label": "They gave higher marks."
+                      },
+                      {
+                        "value": "B",
+                        "label": "They gave lower marks."
+                      },
+                      {
+                        "value": "C",
+                        "label": "Their marks were not significantly different."
+                      }
+                    ],
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 30,
+                    "prompt": "30 students who had helped set criteria [answer]",
+                    "control": "select",
+                    "options": [
+                      {
+                        "value": "A",
+                        "label": "They gave higher marks."
+                      },
+                      {
+                        "value": "B",
+                        "label": "They gave lower marks."
+                      },
+                      {
+                        "value": "C",
+                        "label": "Their marks were not significantly different."
+                      }
+                    ],
+                    "accepted_answers": []
+                  }
+                ]
+              }
+            ],
+            "transcript_segments": [
+              {
+                "segment_number": 1,
+                "speakers": [
+                  "STEVE:\nSALLY:\nSTEVE:\nSALLY:\nSTEVE:\nSALLY:\nSTEVE:\nSALLY:\nSTEVE:\nSALLY:"
+                ],
+                "text": "I can't believe you're still in the library, Sally. You've been here all day. Are you still working on your peer assessment project?\nHi, Steve. Yes, I'm still here and I'm nowhere near finished. I'm still processing the reading I've done on peer assessment. I'm interested to see if students marking each other's work is beneficial. I know a lot of the other students are pretty sceptical about its value as a way of assessing their performance. They think the tutors are in favour of it because they don't have to spend so long marking. But I disagree. I think we can learn a great deal from it.\nYes, I can see one advantage being that it saves time spent going over things in class.\nWell, initially it doesn't seem to work that way, and it can be quite a time-consuming business, because sometimes things have to be marked again if the tutor thinks the students' assessments aren't reliable. The real gain is the fact that the students learn to stand back and assess their own assignments objectively, because they're much more familiar with the marking system.\nYes, I can see that. It gives them an opportunity to reflect on their own performance. And how do they feel about having another student mark their work? Is that good for rapport?\nIn some cases, yes, in some cases, no. I think more research is needed to answer that question.\nWhat happens if a tutor notices that the marks for a particular assignment seem wrong? Should the students mark them again?\nThat might not make any difference. So in that case, the tutor would have to re-mark all those assignments and then go through the marking criteria really carefully with the students on the next assignment with some sample answers.\nRight.\nI've been reading about a research project on peer assessment. The researchers invited a group of students from two different universities to attend a one-day conference. They also invited some university lecturers to attend. Each student gave a short presentation on a project of their choice. Each of these presentations was assessed individually by all the participants, both students and lecturers. To support their marking, they used a set of assessment guidelines that had been prepared the day before by a random selection of students.",
+                "question_cues": [
+                  21,
+                  22,
+                  23,
+                  24
+                ]
+              },
+              {
+                "segment_number": 2,
+                "speakers": [
+                  "STEVE:\nSALLY:\nSTEVE:\nSALLY:\nSTEVE:\nSALLY:\nSTEVE:\nSALLY:\nSTEVE:\nSALLY:\nSTEVE:\nSALLY:\nSTEVE:"
+                ],
+                "text": "So, were the student markers reliable?\nWell, comparisons were made between certain categories of student markers and the group as a whole, including the lecturers. The findings showed that there were some variations in the way different groups marked. Gender did come into play, for example.\nI expect the male students were more generous when marking female presenters, were they?\nQuite the reverse, actually. They were harder on the female presenters than on the males, which wasn't what I'd expected either.\nDid female students show any bias towards male presenters?\nInterestingly not.\nSo, does that suggest women are fairer and more reliable markers than men?\nWell, I wouldn't go that far, it's only a small sample. But significantly the results showed that when women marked other women this didn't affect the grades they gave.\nHmm. What about age were you able to come to any conclusions about that?\nYes, because we had some mature students presenting and we found the marks awarded to them by their younger peers were rather more generous.\nOh I wonder why that is. Now, you said there were groups of students from two universities. Did they tend to favour students making presentations from their own universities?\nIt didn't seem to influence marking one way or the other, which is quite encouraging. We'd been interested to see if students' personal relationships affected their objectivity. One striking variation, though, was in the students who'd been asked to help devise the criteria for the marking scheme. They were actually the toughest markers of all, marking consistently below the tutors.\nReally? Well, it sounds as if it's generated lots of useful data. I expect you'll be here for…",
+                "question_cues": [
+                  25,
+                  26,
+                  27,
+                  28,
+                  29,
+                  30
+                ]
+              }
+            ]
+          },
+          {
+            "part_number": 4,
+            "title": "Bislama - the Pidgin English Language of Vanuatu",
+            "question_range": [
+              31,
+              40
+            ],
+            "question_groups": [
+              {
+                "group_id": "q31-q40",
+                "question_range": [
+                  31,
+                  40
+                ],
+                "question_type": "note_completion",
+                "answer_rule": {
+                  "raw": "Write ONE WORD ONLY for each answer.",
+                  "exact_words": 1,
+                  "allows_number": false
+                },
+                "render_blocks": [
+                  {
+                    "id": "b0127",
+                    "source_block": 127,
+                    "source_paragraph": 123,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "Complete the notes below."
+                  },
+                  {
+                    "id": "b0128",
+                    "source_block": 128,
+                    "source_paragraph": 124,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": "Write ONE WORD ONLY for each answer."
+                  },
+                  {
+                    "id": "b0129",
+                    "source_block": 129,
+                    "source_table": 4,
+                    "type": "table",
+                    "rows": [
+                      [
+                        {
+                          "paragraphs": [
+                            "Bislama - the Pidgin English Language of Vanuatu",
+                            "Languages in Vanuatu",
+                            "Local languages: Actively spoken languages: 81",
+                            "Declining languages: 17",
+                            "{{q:31}} languages: 8",
+                            "Total: 106",
+                            "Foreign languages: English is used in the {{q:32}} system",
+                            "Bislama",
+                            "It is spoken by 90% of the population today.",
+                            "In the past this language was described as {{q:33}}",
+                            "History of Bislama",
+                            "Around 1800 it was used as a common language on many ships.",
+                            "After 1860 Vanuatu people worked in Australian {{q:34}}",
+                            "After 1950 people moved to the {{q:35}}",
+                            "Description of Bislama",
+                            "General:",
+                            "Bislama should be called a {{q:36}} pidgin.",
+                            "Vocabulary:",
+                            "Most words come from English.",
+                            "Words such as 'from' may have more {{q:37}} in Bislama.",
+                            "Less than 10% of words are of {{q:38}} origin.",
+                            "Pacific words describe the natural world and also local {{q:39}}",
+                            "Grammar:",
+                            "It is based on Vanuatu languages.",
+                            "The word 'long' acts as an important {{q:40}} in Bislama."
+                          ],
+                          "text": "Bislama - the Pidgin English Language of Vanuatu\nLanguages in Vanuatu\nLocal languages: Actively spoken languages: 81\nDeclining languages: 17\n{{q:31}} languages: 8\nTotal: 106\nForeign languages: English is used in the {{q:32}} system\nBislama\nIt is spoken by 90% of the population today.\nIn the past this language was described as {{q:33}}\nHistory of Bislama\nAround 1800 it was used as a common language on many ships.\nAfter 1860 Vanuatu people worked in Australian {{q:34}}\nAfter 1950 people moved to the {{q:35}}\nDescription of Bislama\nGeneral:\nBislama should be called a {{q:36}} pidgin.\nVocabulary:\nMost words come from English.\nWords such as 'from' may have more {{q:37}} in Bislama.\nLess than 10% of words are of {{q:38}} origin.\nPacific words describe the natural world and also local {{q:39}}\nGrammar:\nIt is based on Vanuatu languages.\nThe word 'long' acts as an important {{q:40}} in Bislama.",
+                          "colspan": 1
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "id": "b0130",
+                    "source_block": 130,
+                    "source_paragraph": 125,
+                    "type": "paragraph",
+                    "style": "Normal",
+                    "text": ""
+                  }
+                ],
+                "questions": [
+                  {
+                    "number": 31,
+                    "prompt": "[answer] languages: 8",
+                    "control": "text",
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 32,
+                    "prompt": "Foreign languages: English is used in the [answer] system",
+                    "control": "text",
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 33,
+                    "prompt": "In the past this language was described as [answer]",
+                    "control": "text",
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 34,
+                    "prompt": "After 1860 Vanuatu people worked in Australian [answer]",
+                    "control": "text",
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 35,
+                    "prompt": "After 1950 people moved to the [answer]",
+                    "control": "text",
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 36,
+                    "prompt": "Bislama should be called a [answer] pidgin.",
+                    "control": "text",
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 37,
+                    "prompt": "Words such as 'from' may have more [answer] in Bislama.",
+                    "control": "text",
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 38,
+                    "prompt": "Less than 10% of words are of [answer] origin.",
+                    "control": "text",
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 39,
+                    "prompt": "Pacific words describe the natural world and also local [answer]",
+                    "control": "text",
+                    "accepted_answers": []
+                  },
+                  {
+                    "number": 40,
+                    "prompt": "The word 'long' acts as an important [answer] in Bislama.",
+                    "control": "text",
+                    "accepted_answers": []
+                  }
+                ]
+              }
+            ],
+            "transcript_segments": [
+              {
+                "segment_number": 1,
+                "speakers": [],
+                "text": "Good morning and welcome back to the series of linguistics lectures. Today I will be talking about the language Bislama, which is a form of Pidgin English. Linguists use the term Pidgin to describe new languages that are created by combining two or more existing languages, often in a simplified form. The study of pidgin languages is important because it provides us with information about language change and modification. The pidgin English, known as Bislama, is used in the South Pacific nation of Vanuatu, a group of islands where 81 first languages are still regularly used by the local people. There are a further 17 local languages that are in danger of dying out, and 8 that have been identified as extinct. This gives a total of 106 first languages in all, a very high number for a small country with a population of just 200,000 people. Then thinking about foreign languages, English is the most important and has official status, largely because it is the medium for all education purposes. However, it is Bislama that is the most widely spoken language in the country, used regularly by more than 90% of the population. We should note here that in earlier times some people had negative feelings towards the language. In fact, for many years it was commonly referred to as a broken language and its use was discouraged. But attitudes have changed dramatically and today the people of Vanuatu are very proud of this unique language. It is only when we understand the historical context that we can comprehend just why Bislama developed in Vanuatu. The first form of pidgin English in this region can be traced to around 1800, when foreign traders arrived and local people were recruited to work as sailors. On board multilingual ships, there was an obvious need for a common tongue and pidgin English was born. This early form of Bislama continued to spread as trade in the Pacific developed in sandalwood and other local commodities. Then from about 1860, a lot of people from Vanuatu travelled to Australia to work on the new plantations as labourers. Again, because of the multilingual nature of these workplaces, it was very important to have a common language. Finally, in modern times, there have been other pressures that have maintained the need for a common language. Like many other parts of the world, from about the 1950s, Vanuatu experienced a significant migration of its people from small villages into the city, and it has been here that Bislama has really established itself as the country's first language. So then, how can we describe the language itself? In general terms, pidgin languages can be defined as extremely simple versions of the original language. However, this is not a satisfactory definition in this case, and linguists prefer to describe Bislama as a developed pidgin because it has more rules and ideas than most simple pidgin languages found in other parts of the world. Let's think first about the vocabulary. Because Britain was the colonial power, the majority of Bislama's vocabulary is derived from English. However, some care needs to be taken here. For example, the word 'from' in Bislama can also mean 'because of', so we need to be aware that words can have a wider range of meanings in Bislama. Indeed, there are numerous other potentially misleading terms, and English is not the only contributor to the vocabulary. Again, because of the region's history, there are some words, around 5-10%, that are derived from French. Then a relatively small number of words have been taken from local, Pacific languages. Usually this is the case where there is no English equivalent for naturally occurring phenomena or to describe some aspect of the culture that is unique to the country. Finally, a word about grammar. Although the vocabulary is based largely on English, it's important to note that the grammatical structure of Bislama is derived from patterns common in the local languages of Vanuatu. So, for example, there are two distinct pronouns meaning 'we'. One means I and you, and another means I and some others, but not you. Sounds confusing in English, but in the local languages, such distinctions are common. A different example concerns the word 'long'. It is almost the only preposition in Bislama and may be used in place of a whole range of English words such as 'at', 'to', 'with', 'on', 'in', and so on. Well, that is the end of the formal part of the lecture. If you have any questions now, I'll be most happy to answer.",
+                "question_cues": [
+                  31,
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "answer_key": {
+        "status": "not_in_source_document",
+        "grading_enabled": false,
+        "answers": {}
+      },
+      "validation": {
+        "listening_part_count": 4,
+        "reading_passage_count": 3,
+        "listening_question_slots": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
+        ],
+        "reading_question_slots": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
+        ],
+        "listening_has_1_to_40": true,
+        "reading_has_1_to_40": true,
+        "transcript_part_count": 4,
+        "transcript_characters_by_part": {
+          "1": 2984,
+          "2": 2697,
+          "3": 4217,
+          "4": 4319
+        },
+        "all_transcript_parts_have_text": true,
+        "functional_asset_count": 0
+      }
+    }
+  ]
+}
